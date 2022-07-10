@@ -1,7 +1,12 @@
 # Component and package Diagrams of Network Stack
 
+
 This section describes components architecture of repo https://github.com/soramitsu/x-networking/tree/master/AppCommonNetworking/commonNetworking/src/commonMain/kotlin/jp/co/soramitsu/commonnetworking 
 The goal of models is to ease the process of onboarding and getting familiar with project
+
+
+## Fearless
+This diagrams are used for describing https://github.com/soramitsu/x-networking/tree/master/AppCommonNetworking/commonNetworking/src/commonMain/kotlin/jp/co/soramitsu/commonnetworking/fearless 
 
 ![Диаграмма без названия-Страница 7](https://user-images.githubusercontent.com/97196175/172076467-8384111e-66e5-4b02-924e-6ce5c6ead0c4.png)
 
